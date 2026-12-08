@@ -1418,7 +1418,7 @@
     <div class="hero-right">
       <div class="hero-stat-row">
         <div class="hero-stat-box">
-          <div class="hero-stat-num" data-count="21">0</div>
+          <div class="hero-stat-num" data-count="22">0</div>
           <div class="hero-stat-lbl" data-i18n="stat_projects">Live projects</div>
         </div>
         <div class="hero-stat-box">
@@ -1467,7 +1467,7 @@
 
       <div class="about-stats fade-in">
         <div class="stat-card">
-          <div class="stat-num">21</div>
+          <div class="stat-num">22</div>
           <div class="stat-label" data-i18n="stat_projects">Live projects</div>
         </div>
         <div class="stat-card">
@@ -1602,6 +1602,16 @@
         <p class="project-desc" data-i18n="proj_desc_2">A clicker game about time. Built from scratch — mechanics, balance, and the feeling of the process. Small but complete.</p>
         <span class="project-link">
           v0-times-clicker.vercel.app
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+      </a>
+
+      <a href="https://indfy.me/dl404" target="_blank" rel="noopener noreferrer" class="project-card">
+        <span class="project-tag tag-music">Music</span>
+        <p class="project-name" data-i18n="proj_name_22">DL404 Anthem</p>
+        <p class="project-desc" data-i18n="proj_desc_22">The official company song of DL404. Press play and you have found us.</p>
+        <span class="project-link">
+          indfy.me/dl404
           <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </span>
       </a>
@@ -1856,6 +1866,8 @@
 },
   "proj_name_21": {"en": "Academic Portfolio", "ua": "Академічне портфоліо", "ru": "Академическое портфолио", "pl": "Portfolio akademickie", "de": "Akademisches Portfolio", "fr": "Portfolio académique", "es": "Portafolio académico", "pt": "Portfólio acadêmico", "ja": "学術ポートフォリオ", "zh": "学术作品集"},
   "proj_desc_21": {"en": "My academic portfolio website with my academic achievements: research, conference papers, talks and university work.", "ua": "Сайт академічного портфоліо з моїми академічними досягненнями: наукові дослідження, тези, доповіді та університетські здобутки.", "ru": "Сайт академического портфолио с моими академическими достижениями: научные исследования, тезисы, доклады и университетские успехи.", "pl": "Strona z moim portfolio akademickim i osiągnięciami naukowymi: badania, tezy, referaty i osiągnięcia uniwersyteckie.", "de": "Website meines akademischen Portfolios mit meinen Leistungen: Forschung, Konferenzbeiträge, Vorträge und Erfolge an der Universität.", "fr": "Le site de mon portfolio académique avec mes réalisations : recherches, actes de conférences, exposés et travaux universitaires.", "es": "Sitio de mi portafolio académico con mis logros: investigaciones, ponencias, presentaciones y méritos universitarios.", "pt": "Site do meu portfólio acadêmico com minhas conquistas: pesquisas, resumos de conferências, apresentações e realizações universitárias.", "ja": "私の学術的な実績をまとめたポートフォリオサイト。研究、学会予稿、発表、大学での成果を掲載しています。", "zh": "展示我学术成果的作品集网站：科学研究、会议论文摘要、学术报告和大学期间的成就。"},
+  "proj_name_22": {"en": "DL404 Anthem", "ua": "Фірмова пісня DL404", "ru": "Фирменная песня DL404", "pl": "Firmowa piosenka DL404", "de": "Der DL404-Firmensong", "fr": "L’hymne de DL404", "es": "La canción de DL404", "pt": "A música da DL404", "ja": "DL404公式ソング", "zh": "DL404公司主题曲"},
+  "proj_desc_22": {"en": "The official company song of DL404. Press play and you have found us.", "ua": "Офіційна пісня компанії DL404. Увімкни — і вважай, що ти нас знайшов.", "ru": "Официальная песня компании DL404. Включи — и считай, что ты нас нашёл.", "pl": "Oficjalna piosenka firmy DL404. Włącz ją i uznaj, że nas znalazłeś.", "de": "Der offizielle Firmensong von DL404. Drück auf Play, und du hast uns gefunden.", "fr": "La chanson officielle de DL404. Lance-la, et tu nous as trouvés.", "es": "La canción oficial de la empresa DL404. Dale al play y nos habrás encontrado.", "pt": "A música oficial da empresa DL404. Dê o play e você nos encontrou.", "ja": "DL404の公式ソング。再生すれば、私たちを見つけたことになります。", "zh": "DL404的官方公司歌曲。按下播放，就算找到我们了。"},
   "proj_desc_2": {
     "en": "A clicker game about time. Built from scratch — mechanics, balance, and the feeling of the process. Small but complete.",
     "ua": "Клікер про час. Створений з нуля: механіка, баланс і відчуття процесу. Маленький, але завершений.",
@@ -2530,17 +2542,18 @@
     const COMMANDS = {
       help: () => [
         {t:'out', v:'Available commands:'},
-        {t:'highlight', v:'  projects   — list all 20 projects'},
+        {t:'highlight', v:'  projects   — list all 22 projects'},
         {t:'highlight', v:'  whoami     — who is behind DL404'},
         {t:'highlight', v:'  contact    — how to reach us'},
         {t:'highlight', v:'  stack      — tech stack'},
         {t:'highlight', v:'  easter     — you found it. now type it.'},
+        {t:'highlight', v:'  song       — the DL404 anthem'},
         {t:'highlight', v:'  matrix     — enter the matrix'},
         {t:'highlight', v:'  rickroll   — classified files'},
         {t:'highlight', v:'  clear      — clear terminal'},
       ],
       projects: () => [
-        {t:'out', v:'── 20 projects shipped ──'},
+        {t:'out', v:'── 22 projects shipped ──'},
         {t:'line', v:'[art]      Чорне, Біле і Сіре — achroma.pp.ua'},
         {t:'line', v:'[game]     GHOST-BEAT STEALTH — ghostbeat.vercel.app'},
         {t:'line', v:'[news]     Добірка Наживо   — dobirka.pp.ua + t.me/dobirka_nazhyvo'},
@@ -2551,6 +2564,7 @@
         {t:'line', v:'[dev]      ChuChar          — chuchar.lovable.app'},
         {t:'line', v:'[dev]      Kovza            — kovza.lovable.app'},
         {t:'line', v:'[game]     Times Clicker    — v0-times-clicker.vercel.app'},
+        {t:'line', v:'[music]    DL404 Anthem     — indfy.me/dl404'},
         {t:'line', v:'[music]    V1R1DIAN         — indiefy.me/v1r1dian'},
         {t:'line', v:'[research] OEIS A396384     — oeis.org/A396384'},
         {t:'line', v:'[research] OEIS A395680     — oeis.org/A395680'},
@@ -2623,6 +2637,17 @@
           }
         }, 80);
         return [];
+      },
+      song: () => {
+        const link = document.createElement('a');
+        link.className = 'terminal-line';
+        link.href = 'https://indfy.me/dl404';
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.style.color = '#10b981';
+        link.textContent = '▶ play: indfy.me/dl404';
+        termBody.appendChild(link);
+        return [{t:'dim', v:'♪ the official DL404 anthem. you found the soundtrack.'}];
       },
       rickroll: () => {
         const frames = [
@@ -2702,6 +2727,7 @@
         {t:'out',       v:'The first project was a math bot that solved problems'},
         {t:'out',       v:'faster than Danylo Ivanov could write them on paper.'},
         {t:'dim',       v:'The exam went fine. Probably.'},
+        {t:'highlight', v:'♪ psst... now type: song'},
       ],
       clear: () => {
         termBody.innerHTML = '<div class="terminal-line dim">// cleared. type <span style="color:#10b981">help</span> to start</div>';
